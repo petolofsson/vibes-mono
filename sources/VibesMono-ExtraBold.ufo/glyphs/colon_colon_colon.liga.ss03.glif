@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon_colon_colon.liga.ss03" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="colon" xOffset="-1119"/>
+    <component base="colon" xOffset="-650"/>
+    <component base="colon" xOffset="-181"/>
+  </outline>
+</glyph>

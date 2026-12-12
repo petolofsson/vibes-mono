@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon_question_greater.liga.ss03" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="period" xOffset="-1269" yOffset="102"/>
+    <component base="period" xOffset="-1269" yOffset="438"/>
+    <component base="question" xOffset="-722"/>
+    <component base="greater" xOffset="-55"/>
+  </outline>
+</glyph>

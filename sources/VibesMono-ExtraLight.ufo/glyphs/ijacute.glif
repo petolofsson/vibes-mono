@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ijacute" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="295" y="-151" type="line"/>
+      <point x="364" y="-151" type="line"/>
+      <point x="413" y="-151"/>
+      <point x="465" y="-84"/>
+      <point x="465" y="-21" type="qcurve"/>
+      <point x="465" y="593" type="line"/>
+      <point x="533" y="593" type="line"/>
+      <point x="533" y="-23" type="line"/>
+      <point x="533" y="-115"/>
+      <point x="445" y="-214"/>
+      <point x="364" y="-214" type="qcurve"/>
+      <point x="295" y="-214" type="line"/>
+    </contour>
+    <contour>
+      <point x="117" y="593" type="line"/>
+      <point x="185" y="593" type="line"/>
+      <point x="185" y="0" type="line"/>
+      <point x="117" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="226" y="840" type="line"/>
+      <point x="305" y="840" type="line"/>
+      <point x="182" y="678" type="line"/>
+      <point x="121" y="678" type="line"/>
+    </contour>
+    <contour>
+      <point x="574" y="840" type="line"/>
+      <point x="653" y="840" type="line"/>
+      <point x="530" y="678" type="line"/>
+      <point x="469" y="678" type="line"/>
+    </contour>
+  </outline>
+</glyph>

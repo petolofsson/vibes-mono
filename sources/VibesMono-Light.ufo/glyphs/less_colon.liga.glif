@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_colon.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="less" xOffset="-536"/>
+    <component base="period" xOffset="-4" yOffset="102"/>
+    <component base="period" xOffset="-4" yOffset="438"/>
+  </outline>
+</glyph>

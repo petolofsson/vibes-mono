@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greater_greater_greater_equal.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="-1639" y="96" type="line"/>
+      <point x="-1411" y="350" type="line"/>
+      <point x="-1639" y="604" type="line"/>
+      <point x="-1639" y="797" type="line"/>
+      <point x="-1289" y="400" type="line"/>
+      <point x="-1289" y="300" type="line"/>
+      <point x="-1639" y="-97" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1204" y="96" type="line"/>
+      <point x="-976" y="350" type="line"/>
+      <point x="-1204" y="604" type="line"/>
+      <point x="-1204" y="797" type="line"/>
+      <point x="-854" y="400" type="line"/>
+      <point x="-854" y="300" type="line"/>
+      <point x="-1204" y="-97" type="line"/>
+    </contour>
+    <contour>
+      <point x="-770" y="96" type="line"/>
+      <point x="-542" y="350" type="line"/>
+      <point x="-770" y="604" type="line"/>
+      <point x="-770" y="797" type="line"/>
+      <point x="-543" y="540" type="line"/>
+      <point x="338" y="540" type="line"/>
+      <point x="338" y="414" type="line"/>
+      <point x="-432" y="414" type="line"/>
+      <point x="-420" y="400" type="line"/>
+      <point x="-420" y="300" type="line"/>
+      <point x="-432" y="286" type="line"/>
+      <point x="338" y="286" type="line"/>
+      <point x="338" y="160" type="line"/>
+      <point x="-543" y="160" type="line"/>
+      <point x="-770" y="-97" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon_colon.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="period" xOffset="-537" yOffset="100"/>
+    <component base="period" xOffset="-537" yOffset="421"/>
+    <component base="period" xOffset="-113" yOffset="100"/>
+    <component base="period" xOffset="-113" yOffset="421"/>
+  </outline>
+</glyph>

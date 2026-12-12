@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen_hyphen_greater.liga.ss03" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="greater" xOffset="-72"/>
+    <component base="minus" xOffset="-1167"/>
+    <component base="minus" xOffset="-605"/>
+  </outline>
+</glyph>

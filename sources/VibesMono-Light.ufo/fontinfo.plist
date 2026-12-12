@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>1152</integer>
+    <key>capHeight</key>
+    <integer>800</integer>
+    <key>copyright</key>
+    <string>Copyright 2026 The Vibes Mono Project Authors (https://github.com/petolofsson/vibes-mono) Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono) Copyright 2021 The Martian Mono Project Authors (https://github.com/evilmartians/mono) Copyright 2020-2024 The Atkinson Hyperlegible Mono Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next-mono)</string>
+    <key>descender</key>
+    <integer>-288</integer>
+    <key>familyName</key>
+    <string>Vibes Mono</string>
+    <key>openTypeHeadCreated</key>
+    <string>2026/12/12 00:00:00</string>
+    <key>openTypeHheaAscender</key>
+    <integer>1152</integer>
+    <key>openTypeHheaDescender</key>
+    <integer>-288</integer>
+    <key>openTypeHheaLineGap</key>
+    <integer>0</integer>
+    <key>openTypeNameLicense</key>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
+    <key>openTypeNameManufacturer</key>
+    <string>Vibes Mono Project</string>
+    <key>openTypeNameManufacturerURL</key>
+    <string>https://github.com/petolofsson/vibes-mono</string>
+    <key>openTypeOS2Panose</key>
+    <array>
+      <integer>2</integer>
+      <integer>11</integer>
+      <integer>0</integer>
+      <integer>9</integer>
+      <integer>2</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>4</integer>
+    </array>
+    <key>openTypeOS2Type</key>
+    <array/>
+    <key>openTypeOS2TypoAscender</key>
+    <integer>1152</integer>
+    <key>openTypeOS2TypoDescender</key>
+    <integer>-288</integer>
+    <key>openTypeOS2TypoLineGap</key>
+    <integer>0</integer>
+    <key>openTypeOS2VendorID</key>
+    <string>NONE</string>
+    <key>openTypeOS2WeightClass</key>
+    <integer>300</integer>
+    <key>openTypeOS2WidthClass</key>
+    <integer>5</integer>
+    <key>openTypeOS2WinAscent</key>
+    <integer>1152</integer>
+    <key>openTypeOS2WinDescent</key>
+    <integer>288</integer>
+    <key>postscriptIsFixedPitch</key>
+    <true/>
+    <key>styleMapFamilyName</key>
+    <string>Vibes Mono Light</string>
+    <key>styleMapStyleName</key>
+    <string>regular</string>
+    <key>styleName</key>
+    <string>Light</string>
+    <key>unitsPerEm</key>
+    <integer>1000</integer>
+    <key>versionMajor</key>
+    <integer>1</integer>
+    <key>versionMinor</key>
+    <integer>0</integer>
+    <key>xHeight</key>
+    <integer>598</integer>
+  </dict>
+</plist>

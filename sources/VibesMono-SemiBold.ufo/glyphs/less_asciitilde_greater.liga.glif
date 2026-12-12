@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_asciitilde_greater.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="less" xOffset="-1265"/>
+    <component base="asciitilde" xOffset="-650"/>
+    <component base="greater" xOffset="-35"/>
+  </outline>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum_asciicircum_asciicircum.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="-858" y="817" type="line"/>
+      <point x="-713" y="817" type="line"/>
+      <point x="-555" y="561" type="line"/>
+      <point x="-398" y="817" type="line"/>
+      <point x="-252" y="817" type="line"/>
+      <point x="-94" y="561" type="line"/>
+      <point x="63" y="817" type="line"/>
+      <point x="208" y="817" type="line"/>
+      <point x="434" y="451" type="line"/>
+      <point x="297" y="451" type="line"/>
+      <point x="136" y="712" type="line"/>
+      <point x="-25" y="451" type="line"/>
+      <point x="-164" y="451" type="line"/>
+      <point x="-325" y="712" type="line"/>
+      <point x="-486" y="451" type="line"/>
+      <point x="-625" y="451" type="line"/>
+      <point x="-786" y="712" type="line"/>
+      <point x="-947" y="451" type="line"/>
+      <point x="-1084" y="451" type="line"/>
+    </contour>
+  </outline>
+</glyph>

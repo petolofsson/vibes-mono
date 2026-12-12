@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_exclam_hyphen_hyphen.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="-960" y="800" type="line"/>
+      <point x="-960" y="230" type="line"/>
+      <point x="-1074" y="230" type="line"/>
+      <point x="-1074" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1056" y="-7"/>
+      <point x="-1100" y="37"/>
+      <point x="-1100" y="76" type="qcurve"/>
+      <point x="-1100" y="115"/>
+      <point x="-1056" y="159"/>
+      <point x="-1017" y="159" type="qcurve"/>
+      <point x="-977" y="159"/>
+      <point x="-933" y="115"/>
+      <point x="-933" y="76" type="qcurve"/>
+      <point x="-933" y="37"/>
+      <point x="-977" y="-7"/>
+      <point x="-1017" y="-7" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="-1309" y="641" type="line"/>
+      <point x="-1502" y="400" type="line"/>
+      <point x="-1224" y="400" type="line"/>
+      <point x="-1224" y="300" type="line"/>
+      <point x="-1502" y="300" type="line"/>
+      <point x="-1309" y="59" type="line"/>
+      <point x="-1309" y="-92" type="line"/>
+      <point x="-1635" y="320" type="line"/>
+      <point x="-1635" y="380" type="line"/>
+      <point x="-1309" y="792" type="line"/>
+    </contour>
+    <contour>
+      <point x="-810" y="400" type="line"/>
+      <point x="321" y="400" type="line"/>
+      <point x="321" y="300" type="line"/>
+      <point x="-810" y="300" type="line"/>
+    </contour>
+  </outline>
+</glyph>

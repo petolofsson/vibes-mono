@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon_question.liga.ss03" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="period" xOffset="-647" yOffset="100"/>
+    <component base="period" xOffset="-647" yOffset="421"/>
+    <component base="question" xOffset="-106"/>
+  </outline>
+</glyph>

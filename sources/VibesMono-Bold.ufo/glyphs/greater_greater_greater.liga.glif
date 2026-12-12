@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greater_greater_greater.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="-1056" y="96" type="line"/>
+      <point x="-828" y="350" type="line"/>
+      <point x="-1056" y="604" type="line"/>
+      <point x="-1056" y="797" type="line"/>
+      <point x="-706" y="400" type="line"/>
+      <point x="-706" y="300" type="line"/>
+      <point x="-1056" y="-97" type="line"/>
+    </contour>
+    <contour>
+      <point x="-480" y="96" type="line"/>
+      <point x="-252" y="350" type="line"/>
+      <point x="-480" y="604" type="line"/>
+      <point x="-480" y="797" type="line"/>
+      <point x="-130" y="400" type="line"/>
+      <point x="-130" y="300" type="line"/>
+      <point x="-480" y="-97" type="line"/>
+    </contour>
+    <contour>
+      <point x="96" y="96" type="line"/>
+      <point x="324" y="350" type="line"/>
+      <point x="96" y="604" type="line"/>
+      <point x="96" y="797" type="line"/>
+      <point x="446" y="400" type="line"/>
+      <point x="446" y="300" type="line"/>
+      <point x="96" y="-97" type="line"/>
+    </contour>
+  </outline>
+</glyph>

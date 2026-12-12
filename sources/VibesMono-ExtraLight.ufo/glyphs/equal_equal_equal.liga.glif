@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal_equal_equal.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="-1018" y="381" type="line"/>
+      <point x="368" y="381" type="line"/>
+      <point x="368" y="319" type="line"/>
+      <point x="-1018" y="319" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1018" y="609" type="line"/>
+      <point x="368" y="609" type="line"/>
+      <point x="368" y="547" type="line"/>
+      <point x="-1018" y="547" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1018" y="153" type="line"/>
+      <point x="368" y="153" type="line"/>
+      <point x="368" y="91" type="line"/>
+      <point x="-1018" y="91" type="line"/>
+    </contour>
+  </outline>
+</glyph>

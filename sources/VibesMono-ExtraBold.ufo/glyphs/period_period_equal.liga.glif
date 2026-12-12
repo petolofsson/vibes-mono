@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period_period_equal.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="equal" xOffset="-261"/>
+    <component base="period_period.liga" xOffset="-651"/>
+  </outline>
+</glyph>

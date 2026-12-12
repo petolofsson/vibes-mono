@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal_greater.liga.ss03" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="equal" xOffset="-591"/>
+    <component base="greater" xOffset="-29"/>
+  </outline>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0492.loclBSH" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="595" y="800" type="line"/>
+      <point x="595" y="659" type="line"/>
+      <point x="296" y="659" type="line"/>
+      <point x="296" y="0" type="line"/>
+      <point x="146" y="0" type="line"/>
+      <point x="146" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="294" y="436" type="line"/>
+      <point x="509" y="436" type="line"/>
+      <point x="509" y="319" type="line"/>
+      <point x="294" y="319" type="line"/>
+    </contour>
+  </outline>
+</glyph>

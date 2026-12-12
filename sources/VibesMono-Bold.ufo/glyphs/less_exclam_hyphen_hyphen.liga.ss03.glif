@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_exclam_hyphen_hyphen.liga.ss03" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="less" xOffset="-1823"/>
+    <component base="exclam" xOffset="-1329"/>
+    <component base="minus" xOffset="-820"/>
+    <component base="minus" xOffset="-133"/>
+  </outline>
+</glyph>

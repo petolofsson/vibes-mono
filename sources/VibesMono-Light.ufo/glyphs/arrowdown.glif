@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowdown" format="2">
+  <advance width="650"/>
+  <unicode hex="2193"/>
+  <outline>
+    <contour>
+      <point x="170" y="232" type="line"/>
+      <point x="281" y="119" type="line"/>
+      <point x="281" y="800" type="line"/>
+      <point x="369" y="800" type="line"/>
+      <point x="369" y="119" type="line"/>
+      <point x="480" y="232" type="line"/>
+      <point x="599" y="232" type="line"/>
+      <point x="352" y="-15" type="line"/>
+      <point x="298" y="-15" type="line"/>
+      <point x="51" y="232" type="line"/>
+    </contour>
+  </outline>
+</glyph>

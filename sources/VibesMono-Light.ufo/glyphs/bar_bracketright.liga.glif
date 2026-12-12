@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar_bracketright.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="34" y="-42" type="line"/>
+      <point x="262" y="-42" type="line"/>
+      <point x="262" y="802" type="line"/>
+      <point x="34" y="802" type="line"/>
+      <point x="34" y="889" type="line"/>
+      <point x="356" y="889" type="line"/>
+      <point x="356" y="-129" type="line"/>
+      <point x="34" y="-129" type="line"/>
+    </contour>
+    <contour>
+      <point x="-269" y="-129" type="line"/>
+      <point x="-356" y="-129" type="line"/>
+      <point x="-356" y="889" type="line"/>
+      <point x="-269" y="889" type="line"/>
+    </contour>
+  </outline>
+</glyph>

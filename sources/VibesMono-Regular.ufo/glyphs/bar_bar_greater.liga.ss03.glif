@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar_bar_greater.liga.ss03" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="bar" xOffset="-1254"/>
+    <component base="bar" xOffset="-742"/>
+    <component base="greater" xOffset="-134"/>
+  </outline>
+</glyph>

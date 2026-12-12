@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_bar_bar.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="299" y="-100" type="line"/>
+      <point x="139" y="-100" type="line"/>
+      <point x="139" y="800" type="line"/>
+      <point x="299" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="-199" y="-100" type="line"/>
+      <point x="-379" y="-100" type="line"/>
+      <point x="-1066" y="247" type="line"/>
+      <point x="-1066" y="453" type="line"/>
+      <point x="-379" y="800" type="line"/>
+      <point x="-199" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="-923" y="350" type="line"/>
+      <point x="-359" y="72" type="line"/>
+      <point x="-359" y="628" type="line"/>
+    </contour>
+  </outline>
+</glyph>

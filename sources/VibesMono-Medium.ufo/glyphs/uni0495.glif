@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0495" format="2">
+  <advance width="650"/>
+  <unicode hex="0495"/>
+  <outline>
+    <contour>
+      <point x="121" y="606" type="line"/>
+      <point x="518" y="606" type="line"/>
+      <point x="518" y="487" type="line"/>
+      <point x="253" y="487" type="line"/>
+      <point x="253" y="315" type="line"/>
+      <point x="289" y="332"/>
+      <point x="346" y="332" type="qcurve"/>
+      <point x="466" y="332"/>
+      <point x="594" y="189"/>
+      <point x="594" y="54" type="qcurve"/>
+      <point x="594" y="-79"/>
+      <point x="467" y="-219"/>
+      <point x="346" y="-219" type="qcurve"/>
+      <point x="328" y="-219" type="line"/>
+      <point x="328" y="-108" type="line"/>
+      <point x="346" y="-108" type="line"/>
+      <point x="404" y="-108"/>
+      <point x="466" y="-25"/>
+      <point x="466" y="54" type="qcurve"/>
+      <point x="466" y="133"/>
+      <point x="399" y="218"/>
+      <point x="336" y="218" type="qcurve"/>
+      <point x="289" y="218"/>
+      <point x="253" y="202" type="qcurve"/>
+      <point x="253" y="0" type="line"/>
+      <point x="121" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

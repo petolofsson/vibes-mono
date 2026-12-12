@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciitilde_asciitilde_asciitilde.liga.ss03" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="asciitilde" xOffset="-1219"/>
+    <component base="asciitilde" xOffset="-650"/>
+    <component base="asciitilde" xOffset="-81"/>
+  </outline>
+</glyph>

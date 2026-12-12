@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_less_equal.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="-748" y="623" type="line"/>
+      <point x="-979" y="350" type="line"/>
+      <point x="-748" y="77" type="line"/>
+      <point x="-748" y="-95" type="line"/>
+      <point x="-1085" y="311" type="line"/>
+      <point x="-1085" y="389" type="line"/>
+      <point x="-748" y="795" type="line"/>
+    </contour>
+    <contour>
+      <point x="-370" y="623" type="line"/>
+      <point x="-438" y="543" type="line"/>
+      <point x="395" y="543" type="line"/>
+      <point x="395" y="424" type="line"/>
+      <point x="-539" y="424" type="line"/>
+      <point x="-601" y="350" type="line"/>
+      <point x="-539" y="276" type="line"/>
+      <point x="395" y="276" type="line"/>
+      <point x="395" y="157" type="line"/>
+      <point x="-438" y="157" type="line"/>
+      <point x="-370" y="77" type="line"/>
+      <point x="-370" y="-95" type="line"/>
+      <point x="-707" y="311" type="line"/>
+      <point x="-707" y="389" type="line"/>
+      <point x="-370" y="795" type="line"/>
+    </contour>
+  </outline>
+</glyph>

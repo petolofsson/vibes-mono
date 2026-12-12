@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_less_less.liga.ss03" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="494" y="523" type="line"/>
+      <point x="121" y="357" type="line"/>
+      <point x="121" y="343" type="line"/>
+      <point x="494" y="177" type="line"/>
+      <point x="494" y="46" type="line"/>
+      <point x="34" y="256" type="line"/>
+      <point x="34" y="444" type="line"/>
+      <point x="494" y="654" type="line"/>
+    </contour>
+    <contour>
+      <point x="-105" y="523" type="line"/>
+      <point x="-478" y="357" type="line"/>
+      <point x="-478" y="343" type="line"/>
+      <point x="-105" y="177" type="line"/>
+      <point x="-105" y="46" type="line"/>
+      <point x="-565" y="256" type="line"/>
+      <point x="-565" y="444" type="line"/>
+      <point x="-105" y="654" type="line"/>
+    </contour>
+    <contour>
+      <point x="-704" y="523" type="line"/>
+      <point x="-1077" y="357" type="line"/>
+      <point x="-1077" y="343" type="line"/>
+      <point x="-704" y="177" type="line"/>
+      <point x="-704" y="46" type="line"/>
+      <point x="-1164" y="256" type="line"/>
+      <point x="-1164" y="444" type="line"/>
+      <point x="-704" y="654" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="IJacute" format="2">
+  <advance width="650"/>
+  <outline>
+    <component base="acutecomb" xOffset="-174" yOffset="194"/>
+    <component base="acutecomb" xOffset="228" yOffset="194"/>
+    <component base="IJ"/>
+  </outline>
+</glyph>

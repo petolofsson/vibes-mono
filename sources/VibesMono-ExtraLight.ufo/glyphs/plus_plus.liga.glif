@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plus_plus.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="-235" y="319" type="line"/>
+      <point x="-444" y="319" type="line"/>
+      <point x="-444" y="381" type="line"/>
+      <point x="-235" y="381" type="line"/>
+      <point x="-235" y="590" type="line"/>
+      <point x="-174" y="590" type="line"/>
+      <point x="-174" y="381" type="line"/>
+      <point x="174" y="381" type="line"/>
+      <point x="174" y="590" type="line"/>
+      <point x="235" y="590" type="line"/>
+      <point x="235" y="381" type="line"/>
+      <point x="444" y="381" type="line"/>
+      <point x="444" y="319" type="line"/>
+      <point x="235" y="319" type="line"/>
+      <point x="235" y="110" type="line"/>
+      <point x="174" y="110" type="line"/>
+      <point x="174" y="319" type="line"/>
+      <point x="-174" y="319" type="line"/>
+      <point x="-174" y="110" type="line"/>
+      <point x="-235" y="110" type="line"/>
+    </contour>
+  </outline>
+</glyph>

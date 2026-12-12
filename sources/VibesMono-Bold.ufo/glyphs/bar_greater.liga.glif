@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar_greater.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="-395" y="800" type="line"/>
+      <point x="-239" y="800" type="line"/>
+      <point x="455" y="439" type="line"/>
+      <point x="455" y="261" type="line"/>
+      <point x="-239" y="-100" type="line"/>
+      <point x="-395" y="-100" type="line"/>
+    </contour>
+    <contour>
+      <point x="330" y="350" type="line"/>
+      <point x="-255" y="649" type="line"/>
+      <point x="-255" y="51" type="line"/>
+    </contour>
+  </outline>
+</glyph>

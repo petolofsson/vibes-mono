@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam_equal_equal.liga" format="2">
+  <advance width="650"/>
+  <outline>
+    <contour>
+      <point x="-1018" y="381" type="line"/>
+      <point x="-341" y="381" type="line"/>
+      <point x="-263" y="547" type="line"/>
+      <point x="-1018" y="547" type="line"/>
+      <point x="-1018" y="609" type="line"/>
+      <point x="-234" y="609" type="line"/>
+      <point x="-145" y="798" type="line"/>
+      <point x="-83" y="798" type="line"/>
+      <point x="-172" y="609" type="line"/>
+      <point x="368" y="609" type="line"/>
+      <point x="368" y="547" type="line"/>
+      <point x="-201" y="547" type="line"/>
+      <point x="-279" y="381" type="line"/>
+      <point x="368" y="381" type="line"/>
+      <point x="368" y="319" type="line"/>
+      <point x="-309" y="319" type="line"/>
+      <point x="-387" y="153" type="line"/>
+      <point x="368" y="153" type="line"/>
+      <point x="368" y="91" type="line"/>
+      <point x="-416" y="91" type="line"/>
+      <point x="-505" y="-98" type="line"/>
+      <point x="-567" y="-98" type="line"/>
+      <point x="-478" y="91" type="line"/>
+      <point x="-1018" y="91" type="line"/>
+      <point x="-1018" y="153" type="line"/>
+      <point x="-449" y="153" type="line"/>
+      <point x="-371" y="319" type="line"/>
+      <point x="-1018" y="319" type="line"/>
+    </contour>
+  </outline>
+</glyph>
