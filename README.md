@@ -6,7 +6,7 @@ Vibes Mono is a monospaced family for reading code. The lowercase **i** has a ro
 
 [Download individual TTFs](fonts/ttf) · [See all seven weights](documentation/weights.png) · [Compare the source families](documentation/comparison.png)
 
-The `1.01` branch explores a shorter, rounded exclamation mark. See the [design handoff](HANDOFF.md) and [nine comparisons](documentation/exclamation.png). The TTFs here are still version 1.000.
+The `1.01` branch explores a shorter, rounded exclamation mark with a raised dot and tighter spacing in `!!` and `!!!`. See the [spacing comparison](documentation/spacing.png) and [instructions for building the candidate](HANDOFF.md#try-the-spacing-candidate). The TTFs in `fonts/ttf` are still version 1.000.
 
 ## Using the font
 

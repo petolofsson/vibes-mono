@@ -68,7 +68,7 @@ def draw_stem(pen, mid, width, top, bottom, *, ending):
     pen.closePath()
 
 
-def draw_exclamation(font, number):
+def draw_exclamation(font, number, *, dot_bottom=None):
     """Draw clockwise in the 1000-unit em, preserving the original 650-unit cell."""
     g = font["glyf"]
     mid = font["hmtx"]["exclam"][0] // 2
@@ -82,7 +82,7 @@ def draw_exclamation(font, number):
     diameter = ymax - dy
     assert diameter == xmax - dx and len(ends) == 2
     radius = diameter / 2
-    bottom = g["period"].yMin
+    bottom = g["period"].yMin if dot_bottom is None else dot_bottom
     dot_top = bottom + diameter
     ending, offset = stem_config(number)
     pen = TTGlyphPen(None)

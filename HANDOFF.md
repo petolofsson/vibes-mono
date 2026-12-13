@@ -8,7 +8,25 @@
 
 - Centre the mark in the existing 650-unit cell on a 1,000-unit em.
 - Set the top at 736, which is 64 units below the capital height. Round the bottom of the stem outward with a radius of half the stroke width.
-- Copy the dot from the same weight's lowercase `i` and align its bottom with the period. Leave 150 units between the dot and the lowest point of the stem, equivalent to 2.4 px at 16 px before hinting.
+- Copy the dot from the same weight's lowercase `i` and set its bottom 30 units above the baseline. Leave 150 units between the dot and the lowest point of the stem, equivalent to 2.4 px at 16 px before hinting.
+
+## Try the spacing candidate
+
+After the [environment setup](README.md#building), run the following from the repository root.
+
+```sh
+python proofs/spacing.py
+```
+
+The script checks all seven weights and writes the **Vibes Mono Spacing Proof** TTFs and `spacing.png` to `build/exclamation/`. To compare the two columns, keep ligatures off and toggle kerning.
+
+![B1 with a raised dot and kerning off and on](documentation/spacing.png)
+
+The candidate removes the inherited `!!` substitution while keeping operators like `!=` and `!==`. With kerning on, it centres runs of two to five marks at 570 units between stems. Each character still advances 650 units. For six to nine marks the spacing opens up to keep the outer marks inside their cells. Longer runs use the full cell spacing. The period is unchanged.
+
+## Original shape comparison
+
+The original nine designs below align the dot with the period. The current candidate uses the B1 stem with the raised dot.
 
 The letters identify the stem ending. A is flat, B rounds outward and C curves inward. The numbers 1, 2 and 3 mean short, standard and long. **B1 is the first design in the middle group.**
 
@@ -35,4 +53,4 @@ The check looks near the middle of the gap for a row where every pixel has at mo
 
 ## After the review
 
-Read the feedback before taking B1 into the build. If the choice holds, use [the proof geometry](proofs/exclamation.py) to draw the default `exclam` in [design.py](sources/design.py). Rebuild with `bash sources/build.sh`, run `python sources/check.py` and review all seven weights in a terminal. Check `!`, `!!!`, `!!!!!` and `!=` with ligatures both on and off before tagging a release.
+Read the feedback before taking B1 into the build. If the choice holds, apply the [raised B1 outline and spacing rules](proofs/spacing.py) in [design.py](sources/design.py). Rebuild with `bash sources/build.sh`, run `python sources/check.py` and review all seven weights in a terminal. Check `!`, `!!`, `!!!`, `!!!!!` and `!=` with kerning and ligatures toggled independently before tagging a release.
