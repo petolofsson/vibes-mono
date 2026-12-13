@@ -6,6 +6,8 @@ Vibes Mono is a monospaced family for reading code. The lowercase **i** has a ro
 
 [Download individual TTFs](fonts/ttf) · [See all seven weights](documentation/weights.png) · [Compare the source families](documentation/comparison.png)
 
+The `1.01` branch explores a shorter, rounded exclamation mark. See the [design handoff](HANDOFF.md) and [nine comparisons](documentation/exclamation.png). The TTFs here are still version 1.000.
+
 ## Using the font
 
 Install the files in [fonts/ttf](fonts/ttf) and choose **Vibes Mono** in your editor. All seven upright weights from ExtraLight (200) through ExtraBold (800) share a 650-unit cell on a 1,000-unit em. Switching to Bold keeps the columns aligned. Editors with OpenType support can turn off joined operators by disabling the contextual alternates feature, `calt`.

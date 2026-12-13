@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibes Mono · %%TITLE%% · U+0021</title>
+<style>
+%%FONTS%%
+:root {
+  color-scheme: dark;
+  --bg: #161619; --type: #fff; --muted: #b0aeb6; --rule: #403f45;
+  --accent: #ff859c; --gap: #89e7c7; --weight: 400; --size: 16px;
+  --hero: min(10vw, 173px);
+}
+:root.light {
+  color-scheme: light;
+  --bg: #faf7ee; --type: #18171a; --muted: #59585e; --rule: #cecac1;
+  --accent: #ad1848; --gap: #026348;
+}
+* { box-sizing: border-box }
+body {
+  margin: auto; padding: 0 clamp(16px, 3vw, 60px) 36px; max-width: 1750px;
+  background: var(--bg); color: var(--type);
+  font: 400 14px/1.5 Proof, monospace; font-synthesis: none;
+}
+h1, h2, p { margin: 0 }
+header, .brand, .toolbar, .part, .switch, .entry, .row { display: flex; align-items: center }
+header, .toolbar, .entry { justify-content: space-between; gap: 16px; flex-wrap: wrap }
+header { padding: 24px 0 20px; border-bottom: 1px solid var(--rule) }
+h1 { font-size: clamp(21px, 2.2vw, 34px); font-weight: 700 }
+.brand, .part { gap: 14px }
+svg { color: var(--accent); width: 1.8em; height: 1.3em }
+.tag { color: var(--accent); font-weight: 500; margin-right: auto; margin-left: 18px; text-transform: uppercase }
+.tools { display: flex; gap: 8px; margin-left: auto }
+button, input {
+  background: transparent; color: var(--type); font: inherit; border: 1px solid var(--rule);
+  border-radius: 6px; padding: 8px 13px; accent-color: var(--accent); min-width: 0;
+}
+button, input[type=range], summary { cursor: pointer }
+button:hover, input:hover { border-color: var(--accent) }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--gap); outline-offset: 3px }
+button[aria-pressed=true] { color: var(--bg); background: var(--accent); border-color: var(--accent); font-weight: 600 }
+.switch button { border-radius: 0; padding: 7px clamp(8px, .75vw, 14px) }
+.switch button:first-child { border-radius: 6px 0 0 6px }
+.switch button:last-child { border-radius: 0 6px 6px 0 }
+.switch button + button { margin-left: -1px }
+.toolbar { padding: 24px 0 }
+.toolbar label, .eyebrow { color: var(--muted); font-size: 13px }
+#weightName { min-width: 10ch }
+input[type=range] { width: clamp(106px, 13vw, 240px); padding: 0; margin: 0 }
+#sizeName { width: 5ch }
+.grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); border-bottom: 1px solid var(--rule) }
+article { text-align: center; padding: 18px 0 21px; border-top: 1px solid var(--rule); position: relative }
+article + article::before {
+  content: ""; position: absolute; inset: 18px auto 18px 0; border-left: 1px solid var(--rule);
+}
+h2 { font-size: clamp(15px, 1.45vw, 21px); font-weight: 600 }
+h2 span, .number { color: var(--accent); font-size: 13px; font-weight: 500; margin-right: 1.2ch }
+.plate { display: grid; place-items: center; height: var(--hero); margin: 8px auto 12px }
+.shape, .word, .sample, .run { font-feature-settings: var(--variant); font-weight: var(--weight) }
+.shape { font-size: calc(var(--hero) * var(--scale, 1)); line-height: 1 }
+canvas { image-rendering: pixelated; max-width: 90%; height: auto }
+.gap { color: var(--muted); font-weight: 500; font-size: clamp(12px, 1.08vw, 14px) }
+.word { font-size: min(2.6vw, 38px); margin: 14px 0 5px }
+.sample, .run { font-size: var(--size) }
+.row { gap: 24px; padding: 7px 0; border-bottom: 1px solid var(--rule) }
+.name { flex: 0 0 23ch; font-size: 14px; font-weight: 500 }
+.run { white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0 }
+#note { padding-top: 14px; color: var(--muted); font-size: 12px }
+.entry { margin: 26px 0 15px }
+.entry label { color: var(--accent); font-weight: 500 }
+#input { flex: 1; border-color: var(--muted); font-size: 16px }
+details { margin-top: 22px; color: var(--muted); font-size: 13px }
+summary:hover { color: var(--type) }
+details p, pre { margin-top: 14px; max-width: 96ch; white-space: pre-wrap; font: inherit }
+@media (max-width: 1160px) {
+  #weightName { display: none }
+  .part { gap: 10px }
+  .toolbar { gap: 12px }
+}
+@media (max-width: 960px) {
+  .toolbar .part:first-child { flex-basis: 100% }
+  #weightName { display: block }
+  .tag { margin-left: 4px; font-size: 12px }
+}
+@media (max-width: 640px) {
+  body { font-size: 13px }
+  .tag { display: none }
+  #weights { width: 100% }
+  .switch button { flex: 1; padding-inline: 5px }
+  .toolbar, .entry { gap: 10px }
+  #weightName, .eyebrow, .entry label { display: none }
+  .row { gap: 5px }
+  input[type=range] { width: 23vw }
+}
+@media (max-width: 420px) {
+  .brand { gap: 7px; font-size: 18px }
+  .tools button { padding: 6px 8px; font-size: 12px }
+  header { gap: 6px }
+  .toolbar label { display: none }
+  .toolbar .part:first-child { order: 2 }
+  .part { gap: 6px }
+}
+@media (max-width: 370px) {
+  h2 { font-size: 13px }
+  h2 span { font-size: 11px; margin-right: .75ch }
+}
+#repeat button { min-width: 7.5ch; padding-inline: 5px }
+@media (max-width: 640px) {
+  #repeat button { min-width: 7ch; font-size: 12px }
+}
+@media (max-width: 490px) {
+  .tools { margin-left: 0; width: 100%; justify-content: space-between }
+  header { gap: 14px; padding-block: 16px }
+  .tag { display: block; font-size: 10px; margin-left: auto; margin-right: 0 }
+}
+@media (max-width: 379px) {
+  .tag { display: none }
+}
+:root:not(.focus) h2 { font-size: clamp(14px, 1.15vw, 18px) }
+.gap strong { color: var(--type); font-weight: 500 }
+article:nth-child(3n+4)::before { border-left-color: var(--muted) }
+#lengths { justify-content: center; margin-bottom: 20px; font-size: 13px }
+#lengths button { min-width: 9ch }
+:root.focus .grid { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+:root.focus article::before { display: none }
+:root.focus article:nth-child(n+4)::before { display: block }
+:root.focus { --hero: min(20vw, 270px) }
+@media (max-width: 1199px) {
+  :root { --hero: min(23vw, 180px) }
+  :root.focus { --hero: min(23vw, 250px) }
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+  article, .row { order: var(--order) }
+  #rows { display: flex; flex-direction: column }
+  article::before { display: none }
+  article:nth-child(n+4)::before { display: block; border-left-color: var(--rule) }
+  .word { font-size: min(6vw, 32px) }
+}
+@media (max-width: 490px) {
+  h2 span { display: block; margin: 0 0 4px }
+  .gap { min-height: 3em }
+  .gap strong { display: block }
+  .sample { padding: 0 }
+  article { padding-block: 14px }
+}
+@media (max-width: 640px) {
+  .name { flex-basis: 30px; font-size: 0 }
+  .number { display: inline; margin-right: 1ch; font-size: 13px }
+  #lengths button { min-width: 0; font-size: 12px }
+  #lengths button span { display: none }
+}
+article.candidate { box-shadow: inset 0 2px var(--gap) }
+.candidate .number, .candidate h2 span { color: var(--gap) }
+[hidden] { display: none }
+</style>
+<body>
+<header>
+  <h1 class="brand">
+    <svg viewBox="0 0 78 55" fill="none" stroke="currentColor" stroke-width="6" stroke-dasharray="4 1" aria-hidden="true">
+      %%MARK%%
+    </svg>
+    vibes mono
+  </h1>
+  <span class="tag">U+0021 &nbsp; / &nbsp; %%TITLE%%</span>
+  <div class="tools">
+    <div class="switch" id="repeat" role="group" aria-label="Number of exclamation marks">
+      <button aria-label="One exclamation mark">!</button>
+      <button aria-label="Three exclamation marks">!!!</button>
+      <button aria-label="Five exclamation marks">!!!!!</button>
+    </div>
+    <button id="theme">Light paper</button>
+  </div>
+</header>
+<main>
+  <section class="toolbar" aria-label="Proof settings">
+    <div class="part">
+      <span class="eyebrow">Weight</span>
+      <div id="weights" class="switch" role="group" aria-label="Weight"></div>
+      <output id="weightName"></output>
+    </div>
+    <div class="part">
+      <label for="size">Text size</label>
+      <input id="size" aria-label="Text size in pixels" type="range" min="12" max="24" step="1" value="16">
+      <output id="sizeName" for="size"></output>
+    </div>
+    <div class="switch" role="group" aria-label="Large preview">
+      <button id="outline" aria-pressed="true">Outline</button>
+      <button id="pixels" aria-pressed="false">Pixels</button>
+    </div>
+  </section>
+  <div class="switch" id="lengths" role="group" aria-label="Compare by stem length">
+    <button aria-pressed="true">All<span> lengths</span></button>
+    <button aria-pressed="false">Short</button>
+    <button aria-pressed="false">Standard</button>
+    <button aria-pressed="false">Long</button>
+  </div>
+  <section class="grid" aria-label="Compare exclamation marks"></section>
+  <p id="note"></p>
+  <div class="entry">
+    <label for="input">Try your own</label>
+    <input id="input" type="text" aria-label="Text to compare" spellcheck="false" autocomplete="off"
+           value="It works! Wait!!! We made it!!!!!">
+    <button id="reset">Reset</button>
+  </div>
+  <section id="rows" aria-label="Text in each style"></section>
+  <details>
+    <summary>How the gap was tested</summary>
+    <p>The gap runs from the lowest point of the stem to the top of the dot. For the concave end, the two corners are lowest. The numbers under each mark show how far its top sits above or below the capitals at the chosen text size before rounding.</p>
+    <p>Choose Pixels to enlarge FreeType samples at each whole size from 12 to 24 px. To pass, a sample needs a row with at most 10% ink in every pixel near the middle of the gap, with visible ink above and below. Your browser may round the live text differently. Ligatures are off so you can see every exclamation mark.</p>
+    <p id="counts"></p>
+  </details>
+  <details><summary>Font credits and license</summary><pre>%%LICENSE%%</pre></details>
+</main>
+<script>
+const proof = %%DATA%%
+const get = id => document.getElementById(id)
+const root = document.documentElement
+let weight = '400'
+let pixelView = false
+let run = '!'
+
+for (const button of get('repeat').children) {
+  button.onclick = () => { run = button.textContent; refresh() }
+}
+
+const buttons = Object.entries(proof.samples).map(([key, face]) => {
+  const button = document.createElement('button')
+  button.textContent = key
+  button.title = face.name
+  button.setAttribute('aria-label', key + ' ' + face.name)
+  button.onclick = () => { weight = key; refresh() }
+  get('weights').append(button)
+  return button
+})
+
+const marks = proof.names.map((name, i) => {
+  const id = proof.ids[i]
+  const set = proof.sets[i]
+  const feature = '"ss0' + set + '" 1'
+  const article = document.createElement('article')
+  article.style.setProperty('--variant', feature)
+  const heading = name.split(' · ')[0]
+  article.innerHTML = `
+    <h2><span>${id}</span>${heading}</h2>
+    <div class="plate"><div class="shape">!</div><canvas hidden aria-label="Enlarged exclamation mark"></canvas></div>
+    <div class="gap"></div>
+    <div class="word">Yes!</div>
+    <div class="sample">Go!!!</div>`
+  document.querySelector('.grid').append(article)
+  const row = document.createElement('div')
+  row.className = 'row'
+  row.style.setProperty('--variant', feature)
+  row.innerHTML = `<span class="name"><span class="number">${id}</span>${name}</span><span class="run"></span>`
+  get('rows').append(row)
+  // At narrow widths show one length per row, with all three ends together.
+  const order = (i % 3) * 3 + Math.floor(i / 3)
+  for (const element of [article, row]) {
+    element.style.setProperty('--order', order)
+    element.classList.toggle('candidate', id === 'B1')
+  }
+  return {article, row, shape: article.querySelector('.shape'), canvas: article.querySelector('canvas'),
+          gap: article.querySelector('.gap'), run: row.querySelector('.run')}
+})
+
+const lengths = get('lengths')
+Array.from(lengths.children).forEach((button, index) => {
+  button.onclick = () => {
+    root.classList.toggle('focus', index !== 0)
+    for (const option of lengths.children) option.setAttribute('aria-pressed', option === button)
+    marks.forEach(({article, row}, i) => {
+      article.hidden = row.hidden = index !== 0 && i % 3 !== index - 1
+    })
+    refresh()
+  }
+})
+
+function showPixels(canvas, [width, height, ink]) {
+  const alpha = atob(ink)
+  canvas.width = width
+  canvas.height = height
+  const ctx = canvas.getContext('2d')
+  ctx.fillStyle = getComputedStyle(root).getPropertyValue('--type').trim()
+  for (let i = 0; i < alpha.length; i++) {
+    ctx.globalAlpha = alpha.charCodeAt(i) / 255
+    ctx.fillRect(i % width, Math.floor(i / width), 1, 1)
+  }
+  // An integer scale gives every source pixel the same span on the page.
+  const plate = canvas.parentElement
+  const scale = Math.max(1, Math.floor(Math.min(plate.clientHeight * .8 / height, plate.clientWidth * .90 / width)))
+  canvas.style.width = (width * scale) + 'px'
+}
+
+function writeSample() {
+  marks.forEach(mark => { mark.run.textContent = get('input').value })
+}
+
+function refresh() {
+  const face = proof.samples[weight]
+  const size = Number(get('size').value)
+  root.style.setProperty('--weight', weight)
+  root.style.setProperty('--size', size + 'px')
+  buttons.forEach(btn => btn.setAttribute('aria-pressed', btn.textContent === weight))
+  get('weightName').value = face.name
+  get('sizeName').value = size + ' px'
+  get('pixels').setAttribute('aria-pressed', pixelView)
+  get('outline').setAttribute('aria-pressed', !pixelView)
+  get('theme').textContent = root.classList.contains('light') ? 'Dark paper' : 'Light paper'
+  const scale = Math.min(1, (root.classList.contains('focus') ? 1.85 : 1.35) / run.length)
+  root.style.setProperty('--scale', scale)
+  for (const button of get('repeat').children) {
+    button.setAttribute('aria-pressed', button.textContent === run)
+  }
+  get('note').textContent = (pixelView ? 'Magnified FreeType samples at ' + size + ' px. ' : '') +
+    'B1 is the 1.01 candidate. All nine share the same round dot and a ' +
+    (size * face.gap[0] / 1000).toFixed(2) + ' px gap at ' + size + ' px.'
+  marks.forEach(({shape, canvas, gap}, i) => {
+    shape.textContent = run
+    shape.hidden = pixelView
+    canvas.hidden = !pixelView
+    if (pixelView) {
+      const samples = run.length === 1 ? face.pixels : face.runs[run.length]
+      showPixels(canvas, samples[size][i])
+    }
+    const offset = proof.offsets[i] * size / 1000
+    gap.innerHTML = '<strong>' + proof.names[i].split(' · ')[1] + '</strong>'
+    if (offset) gap.append(' ' + (offset > 0 ? '+' : '−') + Math.abs(offset).toFixed(2) + ' px')
+  })
+}
+
+get('theme').onclick = () => { root.classList.toggle('light'); refresh() }
+get('outline').onclick = () => { pixelView = false; refresh() }
+get('pixels').onclick = () => { pixelView = true; refresh() }
+get('input').oninput = writeSample
+get('reset').onclick = () => {
+  get('input').value = get('input').defaultValue
+  writeSample()
+}
+get('size').oninput = refresh
+window.addEventListener('resize', () => { if (pixelView) refresh() })
+get('counts').textContent = proof.names.map((n, i) => n + '  ' + proof.counts[i] + '/' + proof.total).join('     ')
+writeSample()
+// Show B1 between the two other short stems on first load.
+lengths.children[1].click()
+</script>
+</body>
+</html>
