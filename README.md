@@ -1,25 +1,31 @@
 # Vibes Mono
 
-**Version 1.01** · [Standard TTFs](fonts/ttf) · [Nerd Font collection](fonts/nerd-font/VibesMonoNerdFont.ttc) · [Download ZIPs](#download-101)
+**Version 1.02** · [Standard TTFs](fonts/ttf) · [Nerd Font collection](fonts/nerd-font/VibesMonoNerdFont.ttc) · [Download ZIPs](#download-102)
 
 Vibes Mono is a monospaced family for reading code. The lowercase **i** has a round dot, a long bar that reaches left, and a straight stem with no foot. Compare it with the curled **l**, the two bars on **I**, and the flag on **1** in the sample below.
 
 ![Vibes Mono in seven weights, with a pangram, lookalike characters, ligatures and a Python example](documentation/preview.png)
 
-## Download 1.01
+## Download 1.02
 
 | Edition | Install | Choose this family |
 | --- | --- | --- |
-| [Vibes Mono](https://github.com/petolofsson/vibes-mono/releases/download/v1.01/VibesMono.zip) | Unzip and install the TTFs for the weights you use. | `Vibes Mono` |
-| [VibesMono Nerd Font](https://github.com/petolofsson/vibes-mono/releases/download/v1.01/VibesMonoNerdFont.zip) | Unzip and install `VibesMonoNerdFont.ttc` once for all seven weights. | `VibesMono Nerd Font` |
+| [Vibes Mono](https://github.com/petolofsson/vibes-mono/releases/download/v1.02/VibesMono.zip) | Unzip and install the TTFs for the weights you use. | `Vibes Mono` |
+| [VibesMono Nerd Font](https://github.com/petolofsson/vibes-mono/releases/download/v1.02/VibesMonoNerdFont.zip) | Unzip and install `VibesMonoNerdFont.ttc` once for all seven weights. | `VibesMono Nerd Font` |
 
 For terminal prompts, file icons and Powerline symbols, choose the Nerd Font edition. It includes 11,025 additional code points from [Nerd Fonts 3.5.1](https://github.com/ryanoasis/nerd-fonts/releases/tag/v3.5.1). Both editions can be installed together.
 
 [See all seven weights](documentation/weights.png) · [Compare the source families](documentation/comparison.png)
 
+## What changed in 1.02
+
+The dot on `i` now sits over the center of the stem in every weight. In ExtraBold, the dots on `i` and `j` stay level and the tops of `bdhkl` line up at small sizes. In SemiBold, `d g p q u` now follow the height of the lowercase `x`. [Compare 1.01 and 1.02 at terminal sizes](documentation/alignment.png).
+
+After replacing the files, fully quit and reopen your terminal so it loads the new fonts.
+
 ## Using the font
 
-Version 1.01 gives `!` a shorter stem with a rounded tip and a raised dot. With kerning enabled, `!!` and `!!!` sit closer together while the next character stays in its column. See the [spacing comparison](documentation/spacing.png). Terminals that disable kerning keep the regular grid.
+Both editions keep the 1.01 punctuation design. It gives `!` a shorter stem with a rounded tip and a raised dot. With kerning enabled, `!!` and `!!!` sit closer together while the next character stays in its column. See the [spacing comparison](documentation/spacing.png). Terminals that disable kerning keep the regular grid.
 
 All seven upright weights from ExtraLight (200) through ExtraBold (800) share a 650-unit cell on a 1,000-unit em. Switching to Bold keeps the columns aligned. To turn off joined operators like `!=` while keeping the tighter spacing, disable the OpenType feature `calt` and leave `kern` enabled.
 

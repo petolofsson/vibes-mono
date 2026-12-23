@@ -12,7 +12,7 @@ from ufoLib2 import Font
 
 from design import FAMILY, ROOT, WEIGHTS, draw, sources
 
-VERSION = "1.010"
+VERSION = "1.020"
 TTF = ROOT / "fonts/ttf"
 EPOCH = 1797033600  # 2026-12-12 UTC. Use a fixed timestamp for repeatable builds.
 COPYRIGHT = " ".join((ROOT / "OFL.txt").read_text().split("\n\n", 1)[0].splitlines())
@@ -109,8 +109,28 @@ def geometry(font, name):
     return contours
 
 
+def check_alignment(font, style):
+    glyf = font["glyf"]
+    height = glyf["x"].yMax
+    if font["OS/2"].sxHeight != height or glyf["u"].yMax != height:
+        raise ValueError(f"{style} inconsistent x-height")
+    # Rounded bowls overshoot x-height. Check only the flat tops of the stems.
+    for name in "gpq":
+        if not any(a[1] == b[1] == height for ring in geometry(font, name)
+                   for a, b in zip(ring, ring[1:] + ring[:1])):
+            raise ValueError(f"{style} misplaced {name} stem")
+    if geometry(font, "i") != geometry(font, "i.loclTRK") or glyf["i"].yMax != glyf["j"].yMax:
+        raise ValueError(f"{style} inconsistent dots")
+    stem, dot = geometry(font, "i")
+    foot = [x for x, y, _ in stem if y == 0]
+    points = [x for x, _, _ in dot]
+    if abs(min(foot) + max(foot) - min(points) - max(points)) > 1:
+        raise ValueError(f"{style} dot off center by more than half a unit")
+
+
 def check(font, design, style):
     font.ensureDecompiled()
+    check_alignment(font, style)
     names, os2, hhea = font["name"], font["OS/2"], font["hhea"]
     if (names.getBestFamilyName(), names.getBestSubFamilyName()) != (FAMILY, style):
         raise ValueError(f"{style} family or style mismatch")

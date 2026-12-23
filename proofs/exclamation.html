@@ -310,7 +310,7 @@ function refresh() {
     button.setAttribute('aria-pressed', button.textContent === run)
   }
   get('note').textContent = (pixelView ? 'Magnified FreeType samples at ' + size + ' px. ' : '') +
-    'B1 is the 1.01 candidate. All nine share the same round dot and a ' +
+    'B1 has shipped since 1.01. All nine share the same round dot and a ' +
     (size * face.gap[0] / 1000).toFixed(2) + ' px gap at ' + size + ' px.'
   marks.forEach(({shape, canvas, gap}, i) => {
     shape.textContent = run

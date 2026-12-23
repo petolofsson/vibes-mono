@@ -1,10 +1,25 @@
-# Vibes Mono 1.01 test results
+# Vibes Mono 1.02 test results
 
 Both editions use the same seven weights and the same 650-unit advance. The standard fonts each map 638 code points. Each face of the Nerd Font collection maps 11,663. The release check compares every outline and horizontal metric in the collection with its text or symbol source and checks that the original text glyph order and layout tables survive packaging.
 
 On Linux, all seven standard weights passed the Latin Core check. In both editions the exclamation stem and dot stayed separated at each whole size from 12 to 24 px. The [spacing check](../proofs/spacing.py) also measured the positions in runs of one to eleven marks and checked coding ligatures such as `!=` and `!==` with kerning enabled and disabled. A separate offscreen Qt 6 terminal check rendered all seven weights of both families with isolated font files.
 
 To repeat the automated checks, follow the [build instructions](../README.md#building) and run `python sources/check.py` and `python proofs/spacing.py`. The latter writes the spacing comparison to `build/exclamation/spacing.png`.
+
+## Letter alignment
+
+The [1.01 and 1.02 specimens](alignment.png) show the ExtraBold dot and ascender fixes and the SemiBold x-height correction. All uppercase outlines and the exclamation mark match 1.01. A separate 14 pt rendering test with Skrifa and Zeno at 96 dpi showed level tops and baselines for `HTTP` in all seven Nerd Font weights. A HarfBuzz check of all 2,704 ordered pairs of ASCII letters per weight found no shifted letters or changed advances.
+
+With a C compiler, pkg-config and the FreeType development headers installed, run the following after building both editions.
+
+```sh
+cc -Wall -Wextra -O2 proofs/alignment.c -o build/alignment $(pkg-config --cflags --libs freetype2)
+build/alignment fonts/ttf/*.ttf fonts/nerd-font/*.ttc
+```
+
+The check compares flat capitals, ascenders, dot tops and flat x-height letters within their respective groups. It also checks the baseline of `HTTP`. All 14 faces passed from 12 to 24 px in ⅛ px steps and at 14 pt (96 dpi), with native, light, automatic and disabled hinting. The check reproduces the ExtraBold and SemiBold misalignments in 1.01.
+
+A clean build reproduced the seven TTFs, UFOs, collection and both ZIPs byte for byte. FontForge reported the same warnings for ASCII letters in 1.01 and 1.02. It flags a missing anchor on `j` in each weight and self-intersections in SemiBold `A K R a e k m y`. These remain open.
 
 ## Earlier 1.000 test results
 

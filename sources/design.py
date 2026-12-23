@@ -104,6 +104,24 @@ def round_dots(base, donor):
         base["glyf"][name] = circle
 
 
+def align_dots(font):
+    """Align the composite dots without moving the shared accent or punctuation."""
+    glyf = font["glyf"]
+    stroke = glyph(font, "ı").coordinates
+    dot = glyf["uni0307"]
+    dot.recalcBounds(glyf)
+    center = (stroke[1][0] + stroke[2][0]) / 2
+    offset = round(center - (dot.xMin + dot.xMax) / 2)
+    for name in ("i", "i.loclTRK", "uni1ECB"):
+        glyf[name].components[1].x = offset
+
+    # In ExtraBold, dots above 880 pull the autohinter's ascender zone
+    # away from the flat tops of b d h k l. Keep i and j on the same row.
+    for name in ("i", "i.loclTRK", "j"):
+        mark = glyf[name].components[1]
+        mark.y = min(mark.y, 880 - dot.yMax)
+
+
 def balance_strokes(outline, ch, weight, amount):
     """Compensate for Atkinson's finer strokes, especially at text sizes."""
     dx, dy = {
@@ -225,6 +243,9 @@ def draw(style):
         margin = {200: 54, 300: 47, 400: 40, 500: 36, 600: 33,
                   700: 30, 800: 26}[WEIGHTS[style][0]]
         broaden_counters(font, wider, amount, cell, margin)
+        # SemiBold inherits a static sxHeight of 600 from the variable
+        # source, although its interpolated x reaches 610.
+        font["OS/2"].sxHeight = glyph(font, "x").yMax
         customize_i(font, cell, offset=round(0.06 * cell))
         # Pull the f hook inside the cell so adjacent tall glyphs stay clear.
         hook = glyph(font, "f")
@@ -232,6 +253,7 @@ def draw(style):
         round_dots(font, donor)
         for ch in SWAPS:
             transplant(font, donor, ch, cell, wider, amount, margin)
+    align_dots(font)
     customize_exclamation(font, cell)
     update_metrics(font, cell, SWAPS + ROOMIER + "!fı.\u0307")
     return font
