@@ -12,6 +12,7 @@ from ufoLib2 import Font
 
 from design import FAMILY, ROOT, WEIGHTS, draw, sources
 
+VERSION = "1.010"
 TTF = ROOT / "fonts/ttf"
 EPOCH = 1797033600  # 2026-12-12 UTC. Use a fixed timestamp for repeatable builds.
 COPYRIGHT = " ".join((ROOT / "OFL.txt").read_text().split("\n\n", 1)[0].splitlines())
@@ -27,7 +28,7 @@ def export_ufo(design, style, destination):
     info.familyName, info.styleName = FAMILY, style
     info.styleMapFamilyName = FAMILY if style in ("Regular", "Bold") else f"{FAMILY} {style}"
     info.styleMapStyleName = "bold" if style == "Bold" else "regular"
-    info.versionMajor, info.versionMinor = 1, 0
+    info.versionMajor, info.versionMinor = map(int, VERSION.split("."))
     info.unitsPerEm = design["head"].unitsPerEm
     info.ascender, info.descender = design["hhea"].ascent, design["hhea"].descent
     info.capHeight, info.xHeight = design["OS/2"].sCapHeight, design["OS/2"].sxHeight
@@ -75,8 +76,8 @@ def finish(font, design, style):
         designers = design["name"].getDebugName(9) + ", " + donor["name"].getDebugName(9)
     entries = {
         0: COPYRIGHT, 1: FAMILY if linked else f"{FAMILY} {style}",
-        2: style if linked else "Regular", 3: f"1.000;NONE;{ps}",
-        4: f"{FAMILY} {style}", 5: "Version 1.000", 6: ps,
+        2: style if linked else "Regular", 3: f"{VERSION};NONE;{ps}",
+        4: f"{FAMILY} {style}", 5: f"Version {VERSION}", 6: ps,
         8: "Vibes Mono Project", 9: designers + ", petolofsson",
         11: PROJECT, 13: LICENSE, 14: "https://openfontlicense.org",
     }
@@ -113,6 +114,8 @@ def check(font, design, style):
     names, os2, hhea = font["name"], font["OS/2"], font["hhea"]
     if (names.getBestFamilyName(), names.getBestSubFamilyName()) != (FAMILY, style):
         raise ValueError(f"{style} family or style mismatch")
+    if names.getDebugName(5) != f"Version {VERSION}" or round(font["head"].fontRevision, 3) != float(VERSION):
+        raise ValueError(f"{style} release version mismatch")
     if os2.usWeightClass != WEIGHTS[style][0] or not font["post"].isFixedPitch:
         raise ValueError(f"{style} weight or fixed-pitch flag mismatch")
     if (font.getBestCmap() != design.getBestCmap()
@@ -128,7 +131,7 @@ def check(font, design, style):
     if names.getDebugName(0) != COPYRIGHT or names.getDebugName(13) != LICENSE:
         raise ValueError(f"{style} missing credit or license")
     for tag in ("GDEF", "GPOS", "GSUB"):
-        if font.reader[tag] != design.reader[tag]:
+        if font.reader[tag] != design.getTableData(tag):
             raise ValueError(f"{style} changed layout table {tag}")
     if os2.fsType or os2.panose.bProportion != 9:
         raise ValueError(f"{style} embedding or monospace metadata mismatch")

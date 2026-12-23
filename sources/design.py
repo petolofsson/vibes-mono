@@ -7,6 +7,8 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 
+from punctuation import customize_exclamation
+
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "sources/martian-mono"
 DONOR = ROOT / "sources/atkinson-mono"
@@ -230,5 +232,6 @@ def draw(style):
         round_dots(font, donor)
         for ch in SWAPS:
             transplant(font, donor, ch, cell, wider, amount, margin)
-    update_metrics(font, cell, SWAPS + ROOMIER + "fı.\u0307")
+    customize_exclamation(font, cell)
+    update_metrics(font, cell, SWAPS + ROOMIER + "!fı.\u0307")
     return font

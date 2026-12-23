@@ -25,8 +25,8 @@ STEM_WIDTHS = {200: 106, 300: 136, 400: 150, 500: 174, 600: 184, 700: 196, 800: 
 LENGTHS = {"Short": -64, "Standard": 0, "Long": 64}
 ENDINGS = ("Flat", "Rounded", "Concave")
 # Index zero is the shipped glyph. The rest map to ss01 through ss09.
-NAMES = ["1.000"] + [f"{end} · {length}" for end in ENDINGS for length in LENGTHS]
-IDS = ["v1"] + [f"{letter}{i}" for letter in "ABC" for i in range(1, len(LENGTHS) + 1)]
+NAMES = ["1.010"] + [f"{end} · {length}" for end in ENDINGS for length in LENGTHS]
+IDS = ["v1.01"] + [f"{letter}{i}" for letter in "ABC" for i in range(1, len(LENGTHS) + 1)]
 TITLE = "Stem lengths"
 EPOCH = 1797033600  # Match the release to keep all generated data reproducible.
 
@@ -122,7 +122,7 @@ def make_weight(weight):
     with TTFont(source, checkChecksums=2, recalcTimestamp=False) as f:
         assert f["head"].unitsPerEm == 1000 and f["OS/2"].usWeightClass == weight
         assert f["post"].isFixedPitch and f["hmtx"]["exclam"][0] == 650
-        # Use the same outlines and metrics as v1.000. Remove ligatures so a
+        # Use the same outlines and metrics as v1.01. Remove ligatures so a
         # != or !! sequence always shows the actual U+0021 under inspection.
         for table in ("GSUB", "GPOS", "GDEF", "meta"):
             if table in f:
@@ -159,7 +159,7 @@ def make_weight(weight):
         postscript = f"VibesMonoPunctuationProof-{style}"
         proof_names = {
             1: family, 2: style, 3: f"Proof;{postscript}", 4: f"{family} {style}",
-            5: "Version 1.000; Exclamation proof", 6: postscript, 16: family, 17: style,
+            5: "Version 1.010; Exclamation proof", 6: postscript, 16: family, 17: style,
         }
         for nid, value in proof_names.items():
             names.setName(value, nid, 3, 1, 0x409)

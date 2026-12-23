@@ -4,13 +4,22 @@ Vibes Mono is a monospaced family for reading code. The lowercase **i** has a ro
 
 ![Vibes Mono in seven weights, with a pangram, lookalike characters, ligatures and a Python example](documentation/preview.png)
 
-[Download individual TTFs](fonts/ttf) · [See all seven weights](documentation/weights.png) · [Compare the source families](documentation/comparison.png)
+## Download 1.01
 
-The `1.01` branch explores a shorter, rounded exclamation mark with a raised dot and tighter spacing in `!!` and `!!!`. See the [spacing comparison](documentation/spacing.png) and [instructions for building the candidate](HANDOFF.md#try-the-spacing-candidate). The TTFs in `fonts/ttf` are still version 1.000.
+| Edition | Install | Choose this family |
+| --- | --- | --- |
+| [Vibes Mono](https://github.com/petolofsson/vibes-mono/releases/download/v1.01/VibesMono.zip) | Unzip and install the TTFs for the weights you use. | `Vibes Mono` |
+| [VibesMono Nerd Font](https://github.com/petolofsson/vibes-mono/releases/download/v1.01/VibesMonoNerdFont.zip) | Unzip and install `VibesMonoNerdFont.ttc` once for all seven weights. | `VibesMono Nerd Font` |
+
+For terminal prompts, file icons and Powerline symbols, choose the Nerd Font edition. It includes 11,025 additional code points from [Nerd Fonts 3.5.1](https://github.com/ryanoasis/nerd-fonts/releases/tag/v3.5.1). Both editions can be installed together.
+
+[Individual standard TTFs](fonts/ttf) · [See all seven weights](documentation/weights.png) · [Compare the source families](documentation/comparison.png)
 
 ## Using the font
 
-Install the files in [fonts/ttf](fonts/ttf) and choose **Vibes Mono** in your editor. All seven upright weights from ExtraLight (200) through ExtraBold (800) share a 650-unit cell on a 1,000-unit em. Switching to Bold keeps the columns aligned. Editors with OpenType support can turn off joined operators by disabling the contextual alternates feature, `calt`.
+Version 1.01 gives `!` a shorter stem with a rounded tip and a raised dot. With kerning enabled, `!!` and `!!!` sit closer together while the next character stays in its column. See the [spacing comparison](documentation/spacing.png). Terminals that disable kerning keep the regular grid.
+
+All seven upright weights from ExtraLight (200) through ExtraBold (800) share a 650-unit cell on a 1,000-unit em. Switching to Bold keeps the columns aligned. To turn off joined operators like `!=` while keeping the tighter spacing, disable the OpenType feature `calt` and leave `kern` enabled.
 
 ## How the design works
 
@@ -29,18 +38,19 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 bash sources/build.sh
+python sources/release.py
 ```
 
-The build works offline once dependencies are installed. It regenerates the seven UFO directories, compiles the TTFs and renders the specimens. Make changes to [design.py](sources/design.py) for the shapes or [build.py](sources/build.py) for the export and compilation steps. Rebuilding overwrites the generated UFOs.
+The build works offline once dependencies are installed. It regenerates the seven UFO directories, compiles the TTFs and renders the specimens. The [release script](sources/release.py) builds both ZIP files under `build/release/` from the standard TTFs and [prepared symbols](sources/nerd-fonts). Make changes to [punctuation.py](sources/punctuation.py) for the exclamation mark and its spacing, [design.py](sources/design.py) for the shapes or [build.py](sources/build.py) for the export and compilation steps. Rebuilding overwrites the generated UFOs.
 
 The source inputs live alongside the scripts in [sources](sources). [prepare.py](sources/prepare.py) can verify them against pinned downloads or restore missing files. It freezes the SemiBold cut of Martian Mono and all seven weights of Atkinson Hyperlegible Mono from the published variable fonts.
 
-Fontmake compiles the UFO outlines. The build checks glyph order before copying the original OpenType layout tables and feature labels, then runs ttfautohint. Each compiled face must match the scripted design in outline geometry, glyph coverage, bearings, advances and layout tables.
+Fontmake compiles the UFO outlines. The build checks glyph order before copying the updated OpenType layout tables and feature labels, then runs ttfautohint. Each compiled face must match the scripted design in outline geometry, glyph coverage, bearings, advances and layout tables.
 
 ## Checking the fonts
 
-Run `python sources/check.py` to verify the shipped TTFs and fetch a pinned copy of Google Fonts’ Latin Core list. For an offline check, pass the path to the same `GF_Latin_Core.nam` file. See [test results and known gaps](documentation/QA.md) for the Fontspector run and details on Cyrillic coverage.
+Run `python sources/check.py` to verify the shipped TTFs and fetch a pinned copy of Google Fonts’ Latin Core list. For an offline check, pass the path to the same `GF_Latin_Core.nam` file. After packaging, run `python proofs/spacing.py` to test both editions with kerning and ligatures toggled independently. See [test results and known gaps](documentation/QA.md) for the Fontspector run and details on Cyrillic coverage.
 
 ## License and credits
 
-The font software, including the sources and build scripts, is distributed under the [SIL Open Font License 1.1](OFL.txt). See [AUTHORS.txt](AUTHORS.txt) and [CONTRIBUTORS.txt](CONTRIBUTORS.txt). The upstream notices remain in [Martian Mono](sources/martian-mono/OFL.txt) and [Atkinson Hyperlegible Mono](sources/atkinson-mono/OFL.txt). The Martian Mono binaries carry a 2020 notice and the release license carries a 2021 notice. Both are preserved here.
+The font software, including the sources and build scripts, is distributed under the [SIL Open Font License 1.1](OFL.txt). See [AUTHORS.txt](AUTHORS.txt) and [CONTRIBUTORS.txt](CONTRIBUTORS.txt). The upstream notices remain in [Martian Mono](sources/martian-mono/OFL.txt) and [Atkinson Hyperlegible Mono](sources/atkinson-mono/OFL.txt). The Martian Mono binaries carry a 2020 notice and the release license carries a 2021 notice. Both are preserved here. The Nerd Font package includes the [symbol credits and licenses](sources/nerd-fonts/LICENSES.txt).
