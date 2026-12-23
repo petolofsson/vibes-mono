@@ -1,6 +1,7 @@
 """Package the standard fonts and a seven-weight Nerd Font collection offline."""
 
 from copy import copy
+from shutil import copyfile
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from fontTools.fontBuilder import FontBuilder
@@ -104,7 +105,12 @@ def release():
                 with TTFont(path) as base:
                     verify(face, style, base, symbols)
     package("VibesMono.zip", [ROOT / "OFL.txt", *STANDARD])
-    package("VibesMonoNerdFont.zip", [ROOT / "OFL.txt", SYMBOLS / "LICENSES.txt", ttc])
+    nerd_files = [ROOT / "OFL.txt", SYMBOLS / "LICENSES.txt", ttc]
+    package("VibesMonoNerdFont.zip", nerd_files)
+    directory = ROOT / "fonts/nerd-font"
+    directory.mkdir(parents=True, exist_ok=True)
+    for path in nerd_files:
+        copyfile(path, directory / path.name)
 
 
 if __name__ == "__main__":

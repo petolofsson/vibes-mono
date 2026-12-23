@@ -1,5 +1,7 @@
 # Vibes Mono
 
+**Version 1.01** · [Standard TTFs](fonts/ttf) · [Nerd Font collection](fonts/nerd-font/VibesMonoNerdFont.ttc) · [Download ZIPs](#download-101)
+
 Vibes Mono is a monospaced family for reading code. The lowercase **i** has a round dot, a long bar that reaches left, and a straight stem with no foot. Compare it with the curled **l**, the two bars on **I**, and the flag on **1** in the sample below.
 
 ![Vibes Mono in seven weights, with a pangram, lookalike characters, ligatures and a Python example](documentation/preview.png)
@@ -13,7 +15,7 @@ Vibes Mono is a monospaced family for reading code. The lowercase **i** has a ro
 
 For terminal prompts, file icons and Powerline symbols, choose the Nerd Font edition. It includes 11,025 additional code points from [Nerd Fonts 3.5.1](https://github.com/ryanoasis/nerd-fonts/releases/tag/v3.5.1). Both editions can be installed together.
 
-[Individual standard TTFs](fonts/ttf) · [See all seven weights](documentation/weights.png) · [Compare the source families](documentation/comparison.png)
+[See all seven weights](documentation/weights.png) · [Compare the source families](documentation/comparison.png)
 
 ## Using the font
 
@@ -41,7 +43,7 @@ bash sources/build.sh
 python sources/release.py
 ```
 
-The build works offline once dependencies are installed. It regenerates the seven UFO directories, compiles the TTFs and renders the specimens. The [release script](sources/release.py) builds both ZIP files under `build/release/` from the standard TTFs and [prepared symbols](sources/nerd-fonts). Make changes to [punctuation.py](sources/punctuation.py) for the exclamation mark and its spacing, [design.py](sources/design.py) for the shapes or [build.py](sources/build.py) for the export and compilation steps. Rebuilding overwrites the generated UFOs.
+The build works offline once dependencies are installed. It regenerates the seven UFO directories, compiles the TTFs and renders the specimens. The [release script](sources/release.py) updates the collection and license files in [fonts/nerd-font](fonts/nerd-font) and builds both ZIP files under `build/release/` from the standard TTFs and [prepared symbols](sources/nerd-fonts). Make changes to [punctuation.py](sources/punctuation.py) for the exclamation mark and its spacing, [design.py](sources/design.py) for the shapes or [build.py](sources/build.py) for the export and compilation steps. Rebuilding overwrites the generated UFOs.
 
 The source inputs live alongside the scripts in [sources](sources). [prepare.py](sources/prepare.py) can verify them against pinned downloads or restore missing files. It freezes the SemiBold cut of Martian Mono and all seven weights of Atkinson Hyperlegible Mono from the published variable fonts.
 

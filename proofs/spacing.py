@@ -94,7 +94,7 @@ if __name__ == "__main__":
         check(style, data)
         if weight == 500:
             specimen(data)
-    collection = (ROOT / "build/release/VibesMonoNerdFont.ttc").read_bytes()
+    collection = (ROOT / "fonts/nerd-font/VibesMonoNerdFont.ttc").read_bytes()
     styles = ["Regular", *(s for s in WEIGHTS.values() if s != "Regular")]
     for index, style in enumerate(styles):
         check(style, collection, "VibesMono Nerd Font", index)
